@@ -3990,9 +3990,11 @@
 
     /* ==========================================================================
        16. ACCENT-TINTED GLOSSY LIQUID GLASS DESIGN SYSTEM
-       Dynamically matches the user's chosen accent color (preset or custom).
+       Dynamically matches the chosen accent color and transparency slider.
        ========================================================================== */
     :root {
+      --lg-blur: 4.5px;
+      --lg-blur-nav: 6px;
       --lg-bg-base: linear-gradient(
         145deg,
         color-mix(in srgb, var(--primary-container) 78%, #ffffff) 0%,
@@ -4003,44 +4005,44 @@
       --lg-caustic-2: color-mix(in srgb, var(--primary) 24%, transparent);
       --lg-caustic-3: color-mix(in srgb, var(--primary-hover) 22%, transparent);
 
-      /* Crystal-clear accent-tinted glossy glass fills */
+      /* Default 70% clear glossy liquid glass fills (overridden live by slider) */
       --lg-card-bg: linear-gradient(
         152deg,
-        color-mix(in srgb, var(--primary-container) 42%, rgba(255, 255, 255, 0.72)) 0%,
-        color-mix(in srgb, var(--primary-container) 30%, rgba(255, 255, 255, 0.24)) 38%,
-        color-mix(in srgb, var(--primary) 10%, rgba(255, 255, 255, 0.14)) 68%,
-        color-mix(in srgb, var(--primary-container) 46%, rgba(255, 255, 255, 0.42)) 100%
+        color-mix(in srgb, var(--primary-container) 34%, rgba(255, 255, 255, 0.44)) 0%,
+        color-mix(in srgb, var(--primary-container) 22%, rgba(255, 255, 255, 0.14)) 38%,
+        color-mix(in srgb, var(--primary) 8%, rgba(255, 255, 255, 0.08)) 68%,
+        color-mix(in srgb, var(--primary-container) 36%, rgba(255, 255, 255, 0.26)) 100%
       );
       --lg-card-bg-strong: linear-gradient(
         152deg,
-        color-mix(in srgb, var(--primary-container) 36%, rgba(255, 255, 255, 0.86)) 0%,
-        color-mix(in srgb, var(--primary-container) 28%, rgba(255, 255, 255, 0.48)) 46%,
-        color-mix(in srgb, var(--primary) 10%, rgba(255, 255, 255, 0.36)) 76%,
-        color-mix(in srgb, var(--primary-container) 42%, rgba(255, 255, 255, 0.62)) 100%
+        color-mix(in srgb, var(--primary-container) 32%, rgba(255, 255, 255, 0.72)) 0%,
+        color-mix(in srgb, var(--primary-container) 24%, rgba(255, 255, 255, 0.36)) 46%,
+        color-mix(in srgb, var(--primary) 9%, rgba(255, 255, 255, 0.26)) 76%,
+        color-mix(in srgb, var(--primary-container) 36%, rgba(255, 255, 255, 0.48)) 100%
       );
       --lg-inner-bg: linear-gradient(
         158deg,
-        color-mix(in srgb, var(--primary-container) 38%, rgba(255, 255, 255, 0.52)) 0%,
-        color-mix(in srgb, var(--primary) 9%, rgba(255, 255, 255, 0.16)) 52%,
-        color-mix(in srgb, var(--primary-container) 34%, rgba(255, 255, 255, 0.30)) 100%
+        color-mix(in srgb, var(--primary-container) 30%, rgba(255, 255, 255, 0.32)) 0%,
+        color-mix(in srgb, var(--primary) 7%, rgba(255, 255, 255, 0.10)) 52%,
+        color-mix(in srgb, var(--primary-container) 28%, rgba(255, 255, 255, 0.20)) 100%
       );
       --lg-chrome-bg: linear-gradient(
         180deg,
-        color-mix(in srgb, var(--primary-container) 48%, rgba(255, 255, 255, 0.64)) 0%,
-        color-mix(in srgb, var(--primary-container) 28%, rgba(255, 255, 255, 0.26)) 55%,
-        color-mix(in srgb, var(--primary) 12%, rgba(255, 255, 255, 0.36)) 100%
+        color-mix(in srgb, var(--primary-container) 38%, rgba(255, 255, 255, 0.48)) 0%,
+        color-mix(in srgb, var(--primary-container) 22%, rgba(255, 255, 255, 0.18)) 55%,
+        color-mix(in srgb, var(--primary) 10%, rgba(255, 255, 255, 0.24)) 100%
       );
       --lg-nav-bg: linear-gradient(
         165deg,
-        color-mix(in srgb, var(--primary-container) 54%, rgba(255, 255, 255, 0.72)) 0%,
-        color-mix(in srgb, var(--primary-container) 34%, rgba(255, 255, 255, 0.24)) 44%,
-        color-mix(in srgb, var(--primary) 14%, rgba(255, 255, 255, 0.16)) 72%,
-        color-mix(in srgb, var(--primary-container) 52%, rgba(255, 255, 255, 0.46)) 100%
+        color-mix(in srgb, var(--primary-container) 44%, rgba(255, 255, 255, 0.52)) 0%,
+        color-mix(in srgb, var(--primary-container) 26%, rgba(255, 255, 255, 0.16)) 44%,
+        color-mix(in srgb, var(--primary) 10%, rgba(255, 255, 255, 0.10)) 72%,
+        color-mix(in srgb, var(--primary-container) 42%, rgba(255, 255, 255, 0.32)) 100%
       );
       --lg-input-bg: linear-gradient(
         170deg,
-        color-mix(in srgb, var(--primary-container) 28%, rgba(255, 255, 255, 0.62)) 0%,
-        color-mix(in srgb, var(--primary-container) 18%, rgba(255, 255, 255, 0.32)) 100%
+        color-mix(in srgb, var(--primary-container) 22%, rgba(255, 255, 255, 0.46)) 0%,
+        color-mix(in srgb, var(--primary-container) 14%, rgba(255, 255, 255, 0.22)) 100%
       );
 
       --lg-rim: color-mix(in srgb, var(--primary) 26%, rgba(255, 255, 255, 0.88));
@@ -4074,45 +4076,6 @@
         --lg-caustic-2: color-mix(in srgb, var(--primary-container) 44%, transparent);
         --lg-caustic-3: color-mix(in srgb, var(--primary) 24%, transparent);
 
-        --lg-card-bg: linear-gradient(
-          152deg,
-          color-mix(in srgb, var(--primary) 22%, rgba(255, 255, 255, 0.12)) 0%,
-          color-mix(in srgb, var(--primary-container) 24%, rgba(12, 16, 24, 0.26)) 40%,
-          color-mix(in srgb, var(--primary-container) 18%, rgba(8, 12, 20, 0.42)) 72%,
-          color-mix(in srgb, var(--primary) 16%, rgba(255, 255, 255, 0.08)) 100%
-        );
-        --lg-card-bg-strong: linear-gradient(
-          152deg,
-          color-mix(in srgb, var(--primary) 26%, rgba(255, 255, 255, 0.18)) 0%,
-          color-mix(in srgb, var(--primary-container) 32%, rgba(16, 20, 30, 0.64)) 46%,
-          color-mix(in srgb, var(--primary-container) 24%, rgba(12, 16, 24, 0.74)) 78%,
-          color-mix(in srgb, var(--primary) 20%, rgba(255, 255, 255, 0.12)) 100%
-        );
-        --lg-inner-bg: linear-gradient(
-          158deg,
-          color-mix(in srgb, var(--primary) 16%, rgba(255, 255, 255, 0.09)) 0%,
-          color-mix(in srgb, var(--primary-container) 18%, rgba(10, 14, 22, 0.34)) 54%,
-          color-mix(in srgb, var(--primary) 12%, rgba(255, 255, 255, 0.06)) 100%
-        );
-        --lg-chrome-bg: linear-gradient(
-          180deg,
-          color-mix(in srgb, var(--primary) 20%, rgba(255, 255, 255, 0.11)) 0%,
-          color-mix(in srgb, var(--primary-container) 28%, rgba(8, 12, 20, 0.46)) 55%,
-          color-mix(in srgb, var(--primary) 14%, rgba(255, 255, 255, 0.06)) 100%
-        );
-        --lg-nav-bg: linear-gradient(
-          165deg,
-          color-mix(in srgb, var(--primary) 28%, rgba(255, 255, 255, 0.16)) 0%,
-          color-mix(in srgb, var(--primary-container) 32%, rgba(10, 14, 24, 0.34)) 44%,
-          color-mix(in srgb, var(--primary-container) 24%, rgba(8, 12, 20, 0.48)) 74%,
-          color-mix(in srgb, var(--primary) 20%, rgba(255, 255, 255, 0.10)) 100%
-        );
-        --lg-input-bg: linear-gradient(
-          170deg,
-          color-mix(in srgb, var(--primary) 14%, rgba(255, 255, 255, 0.08)) 0%,
-          color-mix(in srgb, var(--primary-container) 16%, rgba(8, 12, 20, 0.46)) 100%
-        );
-
         --lg-rim: color-mix(in srgb, var(--primary) 42%, rgba(255, 255, 255, 0.24));
         --lg-rim-soft: color-mix(in srgb, var(--primary) 28%, rgba(255, 255, 255, 0.14));
         --lg-specular-top: color-mix(in srgb, var(--primary) 34%, rgba(255, 255, 255, 0.48));
@@ -4143,45 +4106,6 @@
       --lg-caustic-1: color-mix(in srgb, var(--primary) 34%, transparent);
       --lg-caustic-2: color-mix(in srgb, var(--primary-container) 44%, transparent);
       --lg-caustic-3: color-mix(in srgb, var(--primary) 24%, transparent);
-
-      --lg-card-bg: linear-gradient(
-        152deg,
-        color-mix(in srgb, var(--primary) 22%, rgba(255, 255, 255, 0.12)) 0%,
-        color-mix(in srgb, var(--primary-container) 24%, rgba(12, 16, 24, 0.26)) 40%,
-        color-mix(in srgb, var(--primary-container) 18%, rgba(8, 12, 20, 0.42)) 72%,
-        color-mix(in srgb, var(--primary) 16%, rgba(255, 255, 255, 0.08)) 100%
-      );
-      --lg-card-bg-strong: linear-gradient(
-        152deg,
-        color-mix(in srgb, var(--primary) 26%, rgba(255, 255, 255, 0.18)) 0%,
-        color-mix(in srgb, var(--primary-container) 32%, rgba(16, 20, 30, 0.64)) 46%,
-        color-mix(in srgb, var(--primary-container) 24%, rgba(12, 16, 24, 0.74)) 78%,
-        color-mix(in srgb, var(--primary) 20%, rgba(255, 255, 255, 0.12)) 100%
-      );
-      --lg-inner-bg: linear-gradient(
-        158deg,
-        color-mix(in srgb, var(--primary) 16%, rgba(255, 255, 255, 0.09)) 0%,
-        color-mix(in srgb, var(--primary-container) 18%, rgba(10, 14, 22, 0.34)) 54%,
-        color-mix(in srgb, var(--primary) 12%, rgba(255, 255, 255, 0.06)) 100%
-      );
-      --lg-chrome-bg: linear-gradient(
-        180deg,
-        color-mix(in srgb, var(--primary) 20%, rgba(255, 255, 255, 0.11)) 0%,
-        color-mix(in srgb, var(--primary-container) 28%, rgba(8, 12, 20, 0.46)) 55%,
-        color-mix(in srgb, var(--primary) 14%, rgba(255, 255, 255, 0.06)) 100%
-      );
-      --lg-nav-bg: linear-gradient(
-        165deg,
-        color-mix(in srgb, var(--primary) 28%, rgba(255, 255, 255, 0.16)) 0%,
-        color-mix(in srgb, var(--primary-container) 32%, rgba(10, 14, 24, 0.34)) 44%,
-        color-mix(in srgb, var(--primary-container) 24%, rgba(8, 12, 20, 0.48)) 74%,
-        color-mix(in srgb, var(--primary) 20%, rgba(255, 255, 255, 0.10)) 100%
-      );
-      --lg-input-bg: linear-gradient(
-        170deg,
-        color-mix(in srgb, var(--primary) 14%, rgba(255, 255, 255, 0.08)) 0%,
-        color-mix(in srgb, var(--primary-container) 16%, rgba(8, 12, 20, 0.46)) 100%
-      );
 
       --lg-rim: color-mix(in srgb, var(--primary) 42%, rgba(255, 255, 255, 0.24));
       --lg-rim-soft: color-mix(in srgb, var(--primary) 28%, rgba(255, 255, 255, 0.14));
@@ -4228,8 +4152,8 @@
     /* Sticky Glossy Liquid Glass Top Bar */
     .top-chrome {
       background: var(--lg-chrome-bg);
-      backdrop-filter: blur(6px) saturate(215%) contrast(1.06) brightness(1.04);
-      -webkit-backdrop-filter: blur(6px) saturate(215%) contrast(1.06) brightness(1.04);
+      backdrop-filter: blur(var(--lg-blur-nav)) saturate(215%) contrast(1.06) brightness(1.04);
+      -webkit-backdrop-filter: blur(var(--lg-blur-nav)) saturate(215%) contrast(1.06) brightness(1.04);
       border-bottom: 1px solid var(--lg-rim);
       box-shadow:
         inset 0 1px 0 var(--lg-specular-top),
@@ -4245,8 +4169,8 @@
     .export-toolbar {
       position: relative;
       background: var(--lg-card-bg);
-      backdrop-filter: blur(5px) saturate(210%) contrast(1.05) brightness(1.04);
-      -webkit-backdrop-filter: blur(5px) saturate(210%) contrast(1.05) brightness(1.04);
+      backdrop-filter: blur(var(--lg-blur)) saturate(210%) contrast(1.05) brightness(1.04);
+      -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(210%) contrast(1.05) brightness(1.04);
       border: 1px solid var(--lg-rim);
       box-shadow:
         inset 0 1.5px 0 var(--lg-specular-top),
@@ -4314,8 +4238,8 @@
     .m3-search-bar,
     .week-filter-select,
     .scope-select {
-      backdrop-filter: blur(5px) saturate(200%);
-      -webkit-backdrop-filter: blur(5px) saturate(200%);
+      backdrop-filter: blur(var(--lg-blur)) saturate(200%);
+      -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(200%);
     }
 
     .m3-input:focus,
@@ -4409,11 +4333,88 @@
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
     }
 
+    /* Glass Transparency Slider Control */
+    .glass-slider-box {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--lg-inner-bg);
+      border: 1px solid var(--lg-rim-soft);
+      box-shadow: inset 0 1px 0 var(--lg-specular-top);
+    }
+
+    .glass-slider-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .glass-slider-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .glass-slider-sub {
+      font-size: 0.8rem;
+      color: var(--on-surface-variant);
+      margin-top: 2px;
+    }
+
+    .glass-slider-input {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: var(--radius-pill);
+      background: color-mix(in srgb, var(--primary) 24%, var(--surface-container-high));
+      outline: none;
+      cursor: pointer;
+    }
+
+    .glass-slider-input::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 10px var(--primary-shadow);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+
+    .glass-slider-input::-webkit-slider-thumb:active {
+      transform: scale(1.14);
+    }
+
+    .glass-slider-input::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 10px var(--primary-shadow);
+      cursor: pointer;
+    }
+
+    .glass-slider-scale {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      margin-top: 6px;
+    }
+
     /* Clear Tinted Glass Desk around Solid White A4 Preview */
     .preview-desk {
       background: var(--lg-inner-bg);
-      backdrop-filter: blur(4px) saturate(190%);
-      -webkit-backdrop-filter: blur(4px) saturate(190%);
+      backdrop-filter: blur(var(--lg-blur)) saturate(190%);
+      -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(190%);
       border: 1px solid var(--lg-rim);
       box-shadow: inset 0 1px 0 var(--lg-specular-top);
     }
@@ -4455,8 +4456,8 @@
 
     .pin-key {
       background: var(--lg-card-bg);
-      backdrop-filter: blur(5px) saturate(210%);
-      -webkit-backdrop-filter: blur(5px) saturate(210%);
+      backdrop-filter: blur(var(--lg-blur)) saturate(210%);
+      -webkit-backdrop-filter: blur(var(--lg-blur)) saturate(210%);
       border: 1px solid var(--lg-rim);
       box-shadow:
         inset 0 1.5px 0 var(--lg-specular-top),
@@ -4490,8 +4491,8 @@
         bottom: calc(10px + env(safe-area-inset-bottom, 0px));
         border-radius: 30px;
         background: var(--lg-nav-bg);
-        backdrop-filter: blur(7px) saturate(230%) contrast(1.08) brightness(1.06);
-        -webkit-backdrop-filter: blur(7px) saturate(230%) contrast(1.08) brightness(1.06);
+        backdrop-filter: blur(var(--lg-blur-nav)) saturate(230%) contrast(1.08) brightness(1.06);
+        -webkit-backdrop-filter: blur(var(--lg-blur-nav)) saturate(230%) contrast(1.08) brightness(1.06);
         border: 1px solid var(--lg-rim);
         border-top: 1.5px solid var(--lg-specular-top);
         padding: 7px 8px;
@@ -4521,7 +4522,8 @@
         background: #ffffff !important;
       }
 
-      body::before {
+      body::before,
+      body::after {
         display: none !important;
       }
 
@@ -4532,24 +4534,24 @@
       }
     }
 
-
     /* ==========================================================================
-       17. ACCENT-MATCHED BACKGROUND DOODLES (REFRACTED THROUGH LIQUID GLASS)
+       17. ACCENT-MATCHED BACKGROUND DOODLES
+       Book, Paper, Pen, Pencil, Clouds, Clock & Calendar refracted through glass
        ========================================================================== */
     :root {
-      --lg-doodle-opacity: 0.14;
+      --lg-doodle-opacity: 0.17;
       --lg-doodle-color: var(--primary);
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --lg-doodle-opacity: 0.15;
+        --lg-doodle-opacity: 0.19;
         --lg-doodle-color: var(--primary);
       }
     }
 
     :root[data-theme="dark"] {
-      --lg-doodle-opacity: 0.15;
+      --lg-doodle-opacity: 0.19;
       --lg-doodle-color: var(--primary);
     }
 
@@ -4566,20 +4568,14 @@
         var(--primary-hover) 55%,
         var(--lg-doodle-color) 100%
       );
-      -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22320%22%20height=%22320%22%20viewBox=%220%200%20320%20320%22%20fill=%22none%22%20stroke=%22%23000%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%20%3Cg%20transform=%22translate(22%2020)%20rotate(-8)%22%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%2234%22%20height=%2242%22%20rx=%225%22/%3E%20%3Cline%20x1=%228%22%20y1=%220%22%20x2=%228%22%20y2=%2242%22/%3E%20%3Cline%20x1=%2214%22%20y1=%2212%22%20x2=%2227%22%20y2=%2212%22/%3E%20%3Cline%20x1=%2214%22%20y1=%2219%22%20x2=%2227%22%20y2=%2219%22/%3E%20%3Cline%20x1=%2214%22%20y1=%2226%22%20x2=%2223%22%20y2=%2226%22/%3E%20%3Cpath%20d=%22M27%2029l4%204%207-8%22%20stroke-width=%221.9%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M104%2028%20Q106%2038%20116%2040%20Q106%2042%20104%2052%20Q102%2042%2092%2040%20Q102%2038%20104%2028%20Z%22/%3E%20%3Cg%20transform=%22translate(158%2018)%20rotate(7)%22%3E%20%3Crect%20x=%220%22%20y=%225%22%20width=%2236%22%20height=%2232%22%20rx=%225%22/%3E%20%3Cline%20x1=%220%22%20y1=%2214%22%20x2=%2236%22%20y2=%2214%22/%3E%20%3Cline%20x1=%2210%22%20y1=%221%22%20x2=%2210%22%20y2=%228%22/%3E%20%3Cline%20x1=%2226%22%20y1=%221%22%20x2=%2226%22%20y2=%228%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2222%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2218%22%20cy=%2222%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2226%22%20cy=%2222%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2229%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2218%22%20cy=%2229%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(252%2024)%20rotate(32)%22%3E%20%3Cpath%20d=%22M4%200h10v32l-5%209-5-9V0z%22/%3E%20%3Cline%20x1=%224%22%20y1=%227%22%20x2=%2214%22%20y2=%227%22/%3E%20%3Cline%20x1=%224%22%20y1=%2231%22%20x2=%2214%22%20y2=%2231%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M18%20106%20c6-6%2012%206%2018%200%20s12%206%2018%200%22/%3E%20%3Cg%20transform=%22translate(86%2088)%20rotate(-6)%22%3E%20%3Cpath%20d=%22M16%204a11%2011%200%200%200-7%2019.5c1.6%201.4%202.5%203.3%202.5%205.5h9c0-2.2.9-4.1%202.5-5.5A11%2011%200%200%200%2016%204z%22/%3E%20%3Cline%20x1=%2212%22%20y1=%2233%22%20x2=%2220%22%20y2=%2233%22/%3E%20%3Cline%20x1=%2213.5%22%20y1=%2237%22%20x2=%2218.5%22%20y2=%2237%22/%3E%20%3Cline%20x1=%2216%22%20y1=%22-2%22%20x2=%2216%22%20y2=%220%22/%3E%20%3Cline%20x1=%223%22%20y1=%2212%22%20x2=%221%22%20y2=%2211%22/%3E%20%3Cline%20x1=%2229%22%20y1=%2212%22%20x2=%2231%22%20y2=%2211%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(178%2096)%22%3E%20%3Ccircle%20cx=%2218%22%20cy=%2218%22%20r=%226.5%22/%3E%20%3Cpath%20d=%22M18%203v4M18%2029v4M3%2018h4M29%2018h4M7.4%207.4l2.8%202.8M25.8%2025.8l2.8%202.8M28.6%207.4l-2.8%202.8M10.2%2025.8l-2.8%202.8%22/%3E%20%3Ccircle%20cx=%2218%22%20cy=%2218%22%20r=%2212%22%20stroke-dasharray=%225%204%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(268%20104)%20rotate(22)%22%3E%20%3Cpath%20d=%22M10%2030V10a6%206%200%200%201%2012%200v22a9%209%200%200%201-18%200V13%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(28%20164)%20rotate(6)%22%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%2232%22%20height=%2232%22%20rx=%227%22/%3E%20%3Cpath%20d=%22M8%2016l5.5%205.5L24%2010%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(106%20174)%20rotate(-8)%22%3E%20%3Cpath%20d=%22M10%204L2%2012l8%208%22/%3E%20%3Cpath%20d=%22M26%204l8%208-8%208%22/%3E%20%3Cline%20x1=%2221%22%20y1=%222%22%20x2=%2215%22%20y2=%2222%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(194%20176)%20rotate(-5)%22%3E%20%3Ccircle%20cx=%2217%22%20cy=%2217%22%20r=%2215%22/%3E%20%3Cpath%20d=%22M17%209v8l6%204%22/%3E%20%3Ccircle%20cx=%2217%22%20cy=%2217%22%20r=%221.2%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M286%20184%20Q287.5%20191%20294%20192.5%20Q287.5%20194%20286%20201%20Q284.5%20194%20278%20192.5%20Q284.5%20191%20286%20184%20Z%22/%3E%20%3Cg%20transform=%22translate(30%20244)%20rotate(-7)%22%3E%20%3Cpath%20d=%22M4%2012h24v15a8%208%200%200%201-8%208h-8a8%208%200%200%201-8-8V12z%22/%3E%20%3Cpath%20d=%22M28%2015h4a4.5%204.5%200%200%201%200%209h-4%22/%3E%20%3Cpath%20d=%22M11%207c0-2.5%202-2.5%202-5%22/%3E%20%3Cpath%20d=%22M19%207c0-2.5%202-2.5%202-5%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(116%20250)%20rotate(10)%22%3E%20%3Cpath%20d=%22M4%202h18a3%203%200%200%201%203%203v30l-12-8-12%208V5a3%203%200%200%201%203-3z%22/%3E%20%3Cline%20x1=%229%22%20y1=%2211%22%20x2=%2217%22%20y2=%2211%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(182%20252)%20rotate(-6)%22%3E%20%3Cpath%20d=%22M2%206c8-4%2015-2%2019%202%204-4%2011-6%2019-2v26c-8-4-15-2-19%202-4-4-11-6-19-2V6z%22/%3E%20%3Cline%20x1=%2221%22%20y1=%228%22%20x2=%2221%22%20y2=%2234%22/%3E%20%3Cline%20x1=%227%22%20y1=%2214%22%20x2=%2216%22%20y2=%2214%22/%3E%20%3Cline%20x1=%227%22%20y1=%2220%22%20x2=%2216%22%20y2=%2220%22/%3E%20%3Cline%20x1=%2226%22%20y1=%2214%22%20x2=%2235%22%20y2=%2214%22/%3E%20%3Cline%20x1=%2226%22%20y1=%2220%22%20x2=%2235%22%20y2=%2220%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(256%20248)%20rotate(-14)%22%3E%20%3Cpath%20d=%22M2%2015L34%203l-8%2028-9-9-15-7z%22/%3E%20%3Cline%20x1=%2234%22%20y1=%223%22%20x2=%2217%22%20y2=%2222%22/%3E%20%3C/g%3E%20%3Ccircle%20cx=%22136%22%20cy=%2264%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22236%22%20cy=%2276%22%20r=%222.5%22/%3E%20%3Ccircle%20cx=%2268%22%20cy=%22146%22%20r=%222%22/%3E%20%3Ccircle%20cx=%22162%22%20cy=%22156%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22248%22%20cy=%22154%22%20r=%222%22/%3E%20%3Ccircle%20cx=%2288%22%20cy=%22232%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22164%22%20cy=%22296%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22298%22%20cy=%2264%22%20r=%222%22/%3E%20%3Cpath%20d=%22M226%20140v8M222%20144h8%22/%3E%20%3Cpath%20d=%22M148%20228v8M144%20232h8%22/%3E%20%3Cpath%20d=%22M68%20296v8M64%20300h8%22/%3E%20%3Cpath%20d=%22M286%20294%20c5-4%2010%204%2015%200%22/%3E%20%3C/svg%3E");
-      mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22320%22%20height=%22320%22%20viewBox=%220%200%20320%20320%22%20fill=%22none%22%20stroke=%22%23000%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%20%3Cg%20transform=%22translate(22%2020)%20rotate(-8)%22%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%2234%22%20height=%2242%22%20rx=%225%22/%3E%20%3Cline%20x1=%228%22%20y1=%220%22%20x2=%228%22%20y2=%2242%22/%3E%20%3Cline%20x1=%2214%22%20y1=%2212%22%20x2=%2227%22%20y2=%2212%22/%3E%20%3Cline%20x1=%2214%22%20y1=%2219%22%20x2=%2227%22%20y2=%2219%22/%3E%20%3Cline%20x1=%2214%22%20y1=%2226%22%20x2=%2223%22%20y2=%2226%22/%3E%20%3Cpath%20d=%22M27%2029l4%204%207-8%22%20stroke-width=%221.9%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M104%2028%20Q106%2038%20116%2040%20Q106%2042%20104%2052%20Q102%2042%2092%2040%20Q102%2038%20104%2028%20Z%22/%3E%20%3Cg%20transform=%22translate(158%2018)%20rotate(7)%22%3E%20%3Crect%20x=%220%22%20y=%225%22%20width=%2236%22%20height=%2232%22%20rx=%225%22/%3E%20%3Cline%20x1=%220%22%20y1=%2214%22%20x2=%2236%22%20y2=%2214%22/%3E%20%3Cline%20x1=%2210%22%20y1=%221%22%20x2=%2210%22%20y2=%228%22/%3E%20%3Cline%20x1=%2226%22%20y1=%221%22%20x2=%2226%22%20y2=%228%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2222%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2218%22%20cy=%2222%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2226%22%20cy=%2222%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2229%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2218%22%20cy=%2229%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(252%2024)%20rotate(32)%22%3E%20%3Cpath%20d=%22M4%200h10v32l-5%209-5-9V0z%22/%3E%20%3Cline%20x1=%224%22%20y1=%227%22%20x2=%2214%22%20y2=%227%22/%3E%20%3Cline%20x1=%224%22%20y1=%2231%22%20x2=%2214%22%20y2=%2231%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M18%20106%20c6-6%2012%206%2018%200%20s12%206%2018%200%22/%3E%20%3Cg%20transform=%22translate(86%2088)%20rotate(-6)%22%3E%20%3Cpath%20d=%22M16%204a11%2011%200%200%200-7%2019.5c1.6%201.4%202.5%203.3%202.5%205.5h9c0-2.2.9-4.1%202.5-5.5A11%2011%200%200%200%2016%204z%22/%3E%20%3Cline%20x1=%2212%22%20y1=%2233%22%20x2=%2220%22%20y2=%2233%22/%3E%20%3Cline%20x1=%2213.5%22%20y1=%2237%22%20x2=%2218.5%22%20y2=%2237%22/%3E%20%3Cline%20x1=%2216%22%20y1=%22-2%22%20x2=%2216%22%20y2=%220%22/%3E%20%3Cline%20x1=%223%22%20y1=%2212%22%20x2=%221%22%20y2=%2211%22/%3E%20%3Cline%20x1=%2229%22%20y1=%2212%22%20x2=%2231%22%20y2=%2211%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(178%2096)%22%3E%20%3Ccircle%20cx=%2218%22%20cy=%2218%22%20r=%226.5%22/%3E%20%3Cpath%20d=%22M18%203v4M18%2029v4M3%2018h4M29%2018h4M7.4%207.4l2.8%202.8M25.8%2025.8l2.8%202.8M28.6%207.4l-2.8%202.8M10.2%2025.8l-2.8%202.8%22/%3E%20%3Ccircle%20cx=%2218%22%20cy=%2218%22%20r=%2212%22%20stroke-dasharray=%225%204%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(268%20104)%20rotate(22)%22%3E%20%3Cpath%20d=%22M10%2030V10a6%206%200%200%201%2012%200v22a9%209%200%200%201-18%200V13%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(28%20164)%20rotate(6)%22%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%2232%22%20height=%2232%22%20rx=%227%22/%3E%20%3Cpath%20d=%22M8%2016l5.5%205.5L24%2010%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(106%20174)%20rotate(-8)%22%3E%20%3Cpath%20d=%22M10%204L2%2012l8%208%22/%3E%20%3Cpath%20d=%22M26%204l8%208-8%208%22/%3E%20%3Cline%20x1=%2221%22%20y1=%222%22%20x2=%2215%22%20y2=%2222%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(194%20176)%20rotate(-5)%22%3E%20%3Ccircle%20cx=%2217%22%20cy=%2217%22%20r=%2215%22/%3E%20%3Cpath%20d=%22M17%209v8l6%204%22/%3E%20%3Ccircle%20cx=%2217%22%20cy=%2217%22%20r=%221.2%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M286%20184%20Q287.5%20191%20294%20192.5%20Q287.5%20194%20286%20201%20Q284.5%20194%20278%20192.5%20Q284.5%20191%20286%20184%20Z%22/%3E%20%3Cg%20transform=%22translate(30%20244)%20rotate(-7)%22%3E%20%3Cpath%20d=%22M4%2012h24v15a8%208%200%200%201-8%208h-8a8%208%200%200%201-8-8V12z%22/%3E%20%3Cpath%20d=%22M28%2015h4a4.5%204.5%200%200%201%200%209h-4%22/%3E%20%3Cpath%20d=%22M11%207c0-2.5%202-2.5%202-5%22/%3E%20%3Cpath%20d=%22M19%207c0-2.5%202-2.5%202-5%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(116%20250)%20rotate(10)%22%3E%20%3Cpath%20d=%22M4%202h18a3%203%200%200%201%203%203v30l-12-8-12%208V5a3%203%200%200%201%203-3z%22/%3E%20%3Cline%20x1=%229%22%20y1=%2211%22%20x2=%2217%22%20y2=%2211%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(182%20252)%20rotate(-6)%22%3E%20%3Cpath%20d=%22M2%206c8-4%2015-2%2019%202%204-4%2011-6%2019-2v26c-8-4-15-2-19%202-4-4-11-6-19-2V6z%22/%3E%20%3Cline%20x1=%2221%22%20y1=%228%22%20x2=%2221%22%20y2=%2234%22/%3E%20%3Cline%20x1=%227%22%20y1=%2214%22%20x2=%2216%22%20y2=%2214%22/%3E%20%3Cline%20x1=%227%22%20y1=%2220%22%20x2=%2216%22%20y2=%2220%22/%3E%20%3Cline%20x1=%2226%22%20y1=%2214%22%20x2=%2235%22%20y2=%2214%22/%3E%20%3Cline%20x1=%2226%22%20y1=%2220%22%20x2=%2235%22%20y2=%2220%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(256%20248)%20rotate(-14)%22%3E%20%3Cpath%20d=%22M2%2015L34%203l-8%2028-9-9-15-7z%22/%3E%20%3Cline%20x1=%2234%22%20y1=%223%22%20x2=%2217%22%20y2=%2222%22/%3E%20%3C/g%3E%20%3Ccircle%20cx=%22136%22%20cy=%2264%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22236%22%20cy=%2276%22%20r=%222.5%22/%3E%20%3Ccircle%20cx=%2268%22%20cy=%22146%22%20r=%222%22/%3E%20%3Ccircle%20cx=%22162%22%20cy=%22156%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22248%22%20cy=%22154%22%20r=%222%22/%3E%20%3Ccircle%20cx=%2288%22%20cy=%22232%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22164%22%20cy=%22296%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22298%22%20cy=%2264%22%20r=%222%22/%3E%20%3Cpath%20d=%22M226%20140v8M222%20144h8%22/%3E%20%3Cpath%20d=%22M148%20228v8M144%20232h8%22/%3E%20%3Cpath%20d=%22M68%20296v8M64%20300h8%22/%3E%20%3Cpath%20d=%22M286%20294%20c5-4%2010%204%2015%200%22/%3E%20%3C/svg%3E");
+      -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22340%22%20viewBox=%220%200%20340%20340%22%20fill=%22none%22%20stroke=%22%23000%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%20%3Cg%20transform=%22translate(18%2022)%20rotate(-8)%22%3E%20%3Cpath%20d=%22M2%207c9-4%2016-2%2021%202%205-4%2012-6%2021-2v28c-9-4-16-2-21%202-5-4-12-6-21-2V7z%22/%3E%20%3Cline%20x1=%2223%22%20y1=%229%22%20x2=%2223%22%20y2=%2237%22/%3E%20%3Cline%20x1=%228%22%20y1=%2215%22%20x2=%2218%22%20y2=%2215%22/%3E%20%3Cline%20x1=%228%22%20y1=%2221%22%20x2=%2218%22%20y2=%2221%22/%3E%20%3Cline%20x1=%228%22%20y1=%2227%22%20x2=%2216%22%20y2=%2227%22/%3E%20%3Cline%20x1=%2228%22%20y1=%2215%22%20x2=%2238%22%20y2=%2215%22/%3E%20%3Cline%20x1=%2228%22%20y1=%2221%22%20x2=%2238%22%20y2=%2221%22/%3E%20%3Cline%20x1=%2228%22%20y1=%2227%22%20x2=%2235%22%20y2=%2227%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(114%2024)%22%3E%20%3Cpath%20d=%22M12%2028h30a9%209%200%200%200%201-18%2013%2013%200%200%200-25-3A9.5%209.5%200%200%200%2012%2028z%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(216%2018)%20rotate(7)%22%3E%20%3Crect%20x=%220%22%20y=%226%22%20width=%2238%22%20height=%2234%22%20rx=%225%22/%3E%20%3Cline%20x1=%220%22%20y1=%2215%22%20x2=%2238%22%20y2=%2215%22/%3E%20%3Cline%20x1=%2210%22%20y1=%221%22%20x2=%2210%22%20y2=%229%22/%3E%20%3Cline%20x1=%2228%22%20y1=%221%22%20x2=%2228%22%20y2=%229%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2223%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2219%22%20cy=%2223%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2228%22%20cy=%2223%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2231%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2219%22%20cy=%2231%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Cpath%20d=%22M25.5%2031l2%202%204-4.5%22%20stroke-width=%221.6%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(302%2028)%20rotate(28)%22%3E%20%3Cpath%20d=%22M5%202h8a2%202%200%200%201%202%202v26l-6%2012-6-12V4a2%202%200%200%201%202-2z%22/%3E%20%3Cline%20x1=%223%22%20y1=%229%22%20x2=%2215%22%20y2=%229%22/%3E%20%3Cline%20x1=%223%22%20y1=%2229%22%20x2=%2215%22%20y2=%2229%22/%3E%20%3Cpath%20d=%22M15%207h3v13%22/%3E%20%3Ccircle%20cx=%229%22%20cy=%2235%22%20r=%221.1%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(28%20112)%20rotate(6)%22%3E%20%3Cpath%20d=%22M4%202h22l10%2010v30a3%203%200%200%201-3%203H4a3%203%200%200%201-3-3V5a3%203%200%200%201%203-3z%22/%3E%20%3Cpath%20d=%22M26%202v10h10%22/%3E%20%3Cline%20x1=%228%22%20y1=%2219%22%20x2=%2228%22%20y2=%2219%22/%3E%20%3Cline%20x1=%228%22%20y1=%2226%22%20x2=%2228%22%20y2=%2226%22/%3E%20%3Cline%20x1=%228%22%20y1=%2233%22%20x2=%2222%22%20y2=%2233%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(124%20102)%20rotate(-36)%22%3E%20%3Cpath%20d=%22M3%200h10v36l-5%2010-5-10V0z%22/%3E%20%3Cline%20x1=%223%22%20y1=%227%22%20x2=%2213%22%20y2=%227%22/%3E%20%3Cline%20x1=%223%22%20y1=%2211%22%20x2=%2213%22%20y2=%2211%22/%3E%20%3Cline%20x1=%228%22%20y1=%2211%22%20x2=%228%22%20y2=%2236%22/%3E%20%3Cline%20x1=%223%22%20y1=%2236%22%20x2=%2213%22%20y2=%2236%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(206%20106)%20rotate(-6)%22%3E%20%3Ccircle%20cx=%2220%22%20cy=%2220%22%20r=%2217%22/%3E%20%3Cpath%20d=%22M20%2010v10l7%204.5%22/%3E%20%3Ccircle%20cx=%2220%22%20cy=%2220%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Cline%20x1=%2220%22%20y1=%225.5%22%20x2=%2220%22%20y2=%227.5%22/%3E%20%3Cline%20x1=%2220%22%20y1=%2232.5%22%20x2=%2220%22%20y2=%2234.5%22/%3E%20%3Cline%20x1=%225.5%22%20y1=%2220%22%20x2=%227.5%22%20y2=%2220%22/%3E%20%3Cline%20x1=%2232.5%22%20y1=%2220%22%20x2=%2234.5%22%20y2=%2220%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(274%20128)%20rotate(4)%22%3E%20%3Cpath%20d=%22M10%2024h26a7.5%207.5%200%200%200%20.8-15%2011%2011%200%200%200-21.2-2.5A8%208%200%200%200%2010%2024z%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(24%20208)%20rotate(-10)%22%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%2234%22%20height=%2244%22%20rx=%225%22/%3E%20%3Cline%20x1=%228%22%20y1=%220%22%20x2=%228%22%20y2=%2244%22/%3E%20%3Crect%20x=%2213%22%20y=%229%22%20width=%2215%22%20height=%229%22%20rx=%222%22/%3E%20%3Cpath%20d=%22M22%2044v-9l4%203%204-3v9%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(106%20206)%20rotate(-4)%22%3E%20%3Cpath%20d=%22M11%2026h28a8.5%208.5%200%200%200%201-17%2012%2012%200%200%200-23-2.5A9%209%200%200%200%2011%2026z%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(198%20206)%20rotate(9)%22%3E%20%3Cpath%20d=%22M3%202h20l9%209v26a3%203%200%200%201-3%203H3a3%203%200%200%201-3-3V5a3%203%200%200%201%203-3z%22/%3E%20%3Cpath%20d=%22M23%202v9h9%22/%3E%20%3Cline%20x1=%227%22%20y1=%2217%22%20x2=%2225%22%20y2=%2217%22/%3E%20%3Cline%20x1=%227%22%20y1=%2224%22%20x2=%2225%22%20y2=%2224%22/%3E%20%3Cline%20x1=%227%22%20y1=%2231%22%20x2=%2219%22%20y2=%2231%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(290%20202)%20rotate(-26)%22%3E%20%3Cpath%20d=%22M4%202h8a2%202%200%200%201%202%202v24l-6%2011-6-11V4a2%202%200%200%201%202-2z%22/%3E%20%3Cline%20x1=%222%22%20y1=%228%22%20x2=%2214%22%20y2=%228%22/%3E%20%3Cline%20x1=%222%22%20y1=%2227%22%20x2=%2214%22%20y2=%2227%22/%3E%20%3Cpath%20d=%22M14%206h3v11%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(72%20284)%20rotate(8)%22%3E%20%3Ccircle%20cx=%2215%22%20cy=%2215%22%20r=%2213%22/%3E%20%3Cpath%20d=%22M15%208v7l5%203%22/%3E%20%3Ccircle%20cx=%2215%22%20cy=%2215%22%20r=%221.2%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(160%20282)%20rotate(-7)%22%3E%20%3Crect%20x=%220%22%20y=%225%22%20width=%2232%22%20height=%2228%22%20rx=%224%22/%3E%20%3Cline%20x1=%220%22%20y1=%2213%22%20x2=%2232%22%20y2=%2213%22/%3E%20%3Cline%20x1=%229%22%20y1=%221%22%20x2=%229%22%20y2=%228%22/%3E%20%3Cline%20x1=%2223%22%20y1=%221%22%20x2=%2223%22%20y2=%228%22/%3E%20%3Ccircle%20cx=%229%22%20cy=%2220%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2216%22%20cy=%2220%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2223%22%20cy=%2220%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%229%22%20cy=%2226%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2216%22%20cy=%2226%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(262%20286)%20rotate(42)%22%3E%20%3Cpath%20d=%22M3%200h9v28l-4.5%208-4.5-8V0z%22/%3E%20%3Cline%20x1=%223%22%20y1=%226%22%20x2=%2212%22%20y2=%226%22/%3E%20%3Cline%20x1=%223%22%20y1=%2227%22%20x2=%2212%22%20y2=%2227%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M90%2068%20Q91.5%2074%2098%2075.5%20Q91.5%2077%2090%2083%20Q88.5%2077%2082%2075.5%20Q88.5%2074%2090%2068%20Z%22/%3E%20%3Cpath%20d=%22M178%20164%20Q179.5%20170%20186%20171.5%20Q179.5%20173%20178%20179%20Q176.5%20173%20170%20171.5%20Q176.5%20170%20178%20164%20Z%22/%3E%20%3Cpath%20d=%22M266%2078%20Q267%2083%20272%2084%20Q267%2085%20266%2090%20Q265%2085%20260%2084%20Q265%2083%20266%2078%20Z%22/%3E%20%3Ccircle%20cx=%22176%22%20cy=%2264%22%20r=%222%22/%3E%20%3Ccircle%20cx=%2284%22%20cy=%22176%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22268%22%20cy=%22182%22%20r=%222%22/%3E%20%3Ccircle%20cx=%22132%22%20cy=%22296%22%20r=%222%22/%3E%20%3Ccircle%20cx=%22234%22%20cy=%22294%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%2224%22%20cy=%22298%22%20r=%222%22/%3E%20%3C/svg%3E");
+      mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22340%22%20height=%22340%22%20viewBox=%220%200%20340%20340%22%20fill=%22none%22%20stroke=%22%23000%22%20stroke-width=%221.8%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%3E%20%3Cg%20transform=%22translate(18%2022)%20rotate(-8)%22%3E%20%3Cpath%20d=%22M2%207c9-4%2016-2%2021%202%205-4%2012-6%2021-2v28c-9-4-16-2-21%202-5-4-12-6-21-2V7z%22/%3E%20%3Cline%20x1=%2223%22%20y1=%229%22%20x2=%2223%22%20y2=%2237%22/%3E%20%3Cline%20x1=%228%22%20y1=%2215%22%20x2=%2218%22%20y2=%2215%22/%3E%20%3Cline%20x1=%228%22%20y1=%2221%22%20x2=%2218%22%20y2=%2221%22/%3E%20%3Cline%20x1=%228%22%20y1=%2227%22%20x2=%2216%22%20y2=%2227%22/%3E%20%3Cline%20x1=%2228%22%20y1=%2215%22%20x2=%2238%22%20y2=%2215%22/%3E%20%3Cline%20x1=%2228%22%20y1=%2221%22%20x2=%2238%22%20y2=%2221%22/%3E%20%3Cline%20x1=%2228%22%20y1=%2227%22%20x2=%2235%22%20y2=%2227%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(114%2024)%22%3E%20%3Cpath%20d=%22M12%2028h30a9%209%200%200%200%201-18%2013%2013%200%200%200-25-3A9.5%209.5%200%200%200%2012%2028z%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(216%2018)%20rotate(7)%22%3E%20%3Crect%20x=%220%22%20y=%226%22%20width=%2238%22%20height=%2234%22%20rx=%225%22/%3E%20%3Cline%20x1=%220%22%20y1=%2215%22%20x2=%2238%22%20y2=%2215%22/%3E%20%3Cline%20x1=%2210%22%20y1=%221%22%20x2=%2210%22%20y2=%229%22/%3E%20%3Cline%20x1=%2228%22%20y1=%221%22%20x2=%2228%22%20y2=%229%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2223%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2219%22%20cy=%2223%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2228%22%20cy=%2223%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2210%22%20cy=%2231%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2219%22%20cy=%2231%22%20r=%221.5%22%20fill=%22%23000%22/%3E%20%3Cpath%20d=%22M25.5%2031l2%202%204-4.5%22%20stroke-width=%221.6%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(302%2028)%20rotate(28)%22%3E%20%3Cpath%20d=%22M5%202h8a2%202%200%200%201%202%202v26l-6%2012-6-12V4a2%202%200%200%201%202-2z%22/%3E%20%3Cline%20x1=%223%22%20y1=%229%22%20x2=%2215%22%20y2=%229%22/%3E%20%3Cline%20x1=%223%22%20y1=%2229%22%20x2=%2215%22%20y2=%2229%22/%3E%20%3Cpath%20d=%22M15%207h3v13%22/%3E%20%3Ccircle%20cx=%229%22%20cy=%2235%22%20r=%221.1%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(28%20112)%20rotate(6)%22%3E%20%3Cpath%20d=%22M4%202h22l10%2010v30a3%203%200%200%201-3%203H4a3%203%200%200%201-3-3V5a3%203%200%200%201%203-3z%22/%3E%20%3Cpath%20d=%22M26%202v10h10%22/%3E%20%3Cline%20x1=%228%22%20y1=%2219%22%20x2=%2228%22%20y2=%2219%22/%3E%20%3Cline%20x1=%228%22%20y1=%2226%22%20x2=%2228%22%20y2=%2226%22/%3E%20%3Cline%20x1=%228%22%20y1=%2233%22%20x2=%2222%22%20y2=%2233%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(124%20102)%20rotate(-36)%22%3E%20%3Cpath%20d=%22M3%200h10v36l-5%2010-5-10V0z%22/%3E%20%3Cline%20x1=%223%22%20y1=%227%22%20x2=%2213%22%20y2=%227%22/%3E%20%3Cline%20x1=%223%22%20y1=%2211%22%20x2=%2213%22%20y2=%2211%22/%3E%20%3Cline%20x1=%228%22%20y1=%2211%22%20x2=%228%22%20y2=%2236%22/%3E%20%3Cline%20x1=%223%22%20y1=%2236%22%20x2=%2213%22%20y2=%2236%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(206%20106)%20rotate(-6)%22%3E%20%3Ccircle%20cx=%2220%22%20cy=%2220%22%20r=%2217%22/%3E%20%3Cpath%20d=%22M20%2010v10l7%204.5%22/%3E%20%3Ccircle%20cx=%2220%22%20cy=%2220%22%20r=%221.4%22%20fill=%22%23000%22/%3E%20%3Cline%20x1=%2220%22%20y1=%225.5%22%20x2=%2220%22%20y2=%227.5%22/%3E%20%3Cline%20x1=%2220%22%20y1=%2232.5%22%20x2=%2220%22%20y2=%2234.5%22/%3E%20%3Cline%20x1=%225.5%22%20y1=%2220%22%20x2=%227.5%22%20y2=%2220%22/%3E%20%3Cline%20x1=%2232.5%22%20y1=%2220%22%20x2=%2234.5%22%20y2=%2220%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(274%20128)%20rotate(4)%22%3E%20%3Cpath%20d=%22M10%2024h26a7.5%207.5%200%200%200%20.8-15%2011%2011%200%200%200-21.2-2.5A8%208%200%200%200%2010%2024z%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(24%20208)%20rotate(-10)%22%3E%20%3Crect%20x=%220%22%20y=%220%22%20width=%2234%22%20height=%2244%22%20rx=%225%22/%3E%20%3Cline%20x1=%228%22%20y1=%220%22%20x2=%228%22%20y2=%2244%22/%3E%20%3Crect%20x=%2213%22%20y=%229%22%20width=%2215%22%20height=%229%22%20rx=%222%22/%3E%20%3Cpath%20d=%22M22%2044v-9l4%203%204-3v9%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(106%20206)%20rotate(-4)%22%3E%20%3Cpath%20d=%22M11%2026h28a8.5%208.5%200%200%200%201-17%2012%2012%200%200%200-23-2.5A9%209%200%200%200%2011%2026z%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(198%20206)%20rotate(9)%22%3E%20%3Cpath%20d=%22M3%202h20l9%209v26a3%203%200%200%201-3%203H3a3%203%200%200%201-3-3V5a3%203%200%200%201%203-3z%22/%3E%20%3Cpath%20d=%22M23%202v9h9%22/%3E%20%3Cline%20x1=%227%22%20y1=%2217%22%20x2=%2225%22%20y2=%2217%22/%3E%20%3Cline%20x1=%227%22%20y1=%2224%22%20x2=%2225%22%20y2=%2224%22/%3E%20%3Cline%20x1=%227%22%20y1=%2231%22%20x2=%2219%22%20y2=%2231%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(290%20202)%20rotate(-26)%22%3E%20%3Cpath%20d=%22M4%202h8a2%202%200%200%201%202%202v24l-6%2011-6-11V4a2%202%200%200%201%202-2z%22/%3E%20%3Cline%20x1=%222%22%20y1=%228%22%20x2=%2214%22%20y2=%228%22/%3E%20%3Cline%20x1=%222%22%20y1=%2227%22%20x2=%2214%22%20y2=%2227%22/%3E%20%3Cpath%20d=%22M14%206h3v11%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(72%20284)%20rotate(8)%22%3E%20%3Ccircle%20cx=%2215%22%20cy=%2215%22%20r=%2213%22/%3E%20%3Cpath%20d=%22M15%208v7l5%203%22/%3E%20%3Ccircle%20cx=%2215%22%20cy=%2215%22%20r=%221.2%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(160%20282)%20rotate(-7)%22%3E%20%3Crect%20x=%220%22%20y=%225%22%20width=%2232%22%20height=%2228%22%20rx=%224%22/%3E%20%3Cline%20x1=%220%22%20y1=%2213%22%20x2=%2232%22%20y2=%2213%22/%3E%20%3Cline%20x1=%229%22%20y1=%221%22%20x2=%229%22%20y2=%228%22/%3E%20%3Cline%20x1=%2223%22%20y1=%221%22%20x2=%2223%22%20y2=%228%22/%3E%20%3Ccircle%20cx=%229%22%20cy=%2220%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2216%22%20cy=%2220%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2223%22%20cy=%2220%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%229%22%20cy=%2226%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3Ccircle%20cx=%2216%22%20cy=%2226%22%20r=%221.3%22%20fill=%22%23000%22/%3E%20%3C/g%3E%20%3Cg%20transform=%22translate(262%20286)%20rotate(42)%22%3E%20%3Cpath%20d=%22M3%200h9v28l-4.5%208-4.5-8V0z%22/%3E%20%3Cline%20x1=%223%22%20y1=%226%22%20x2=%2212%22%20y2=%226%22/%3E%20%3Cline%20x1=%223%22%20y1=%2227%22%20x2=%2212%22%20y2=%2227%22/%3E%20%3C/g%3E%20%3Cpath%20d=%22M90%2068%20Q91.5%2074%2098%2075.5%20Q91.5%2077%2090%2083%20Q88.5%2077%2082%2075.5%20Q88.5%2074%2090%2068%20Z%22/%3E%20%3Cpath%20d=%22M178%20164%20Q179.5%20170%20186%20171.5%20Q179.5%20173%20178%20179%20Q176.5%20173%20170%20171.5%20Q176.5%20170%20178%20164%20Z%22/%3E%20%3Cpath%20d=%22M266%2078%20Q267%2083%20272%2084%20Q267%2085%20266%2090%20Q265%2085%20260%2084%20Q265%2083%20266%2078%20Z%22/%3E%20%3Ccircle%20cx=%22176%22%20cy=%2264%22%20r=%222%22/%3E%20%3Ccircle%20cx=%2284%22%20cy=%22176%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%22268%22%20cy=%22182%22%20r=%222%22/%3E%20%3Ccircle%20cx=%22132%22%20cy=%22296%22%20r=%222%22/%3E%20%3Ccircle%20cx=%22234%22%20cy=%22294%22%20r=%222.2%22/%3E%20%3Ccircle%20cx=%2224%22%20cy=%22298%22%20r=%222%22/%3E%20%3C/svg%3E");
       -webkit-mask-repeat: repeat;
       mask-repeat: repeat;
-      -webkit-mask-size: 320px 320px;
-      mask-size: 320px 320px;
+      -webkit-mask-size: 340px 340px;
+      mask-size: 340px 340px;
       -webkit-mask-position: center top;
       mask-position: center top;
-    }
-
-    @media print {
-      body::after {
-        display: none !important;
-      }
     }
 
   </style>
@@ -5314,6 +5310,22 @@
               <span>Custom</span>
             </label>
           </div>
+          <div class="glass-slider-box">
+            <div class="glass-slider-head">
+              <div>
+                <div class="glass-slider-title">Liquid Glass Transparency</div>
+                <div class="glass-slider-sub">Adjust how clear and glassy cards, bars, and menus appear.</div>
+              </div>
+              <span class="chip chip-primary" id="glass-transparency-val">70%</span>
+            </div>
+            <input type="range" id="glass-transparency-slider" class="glass-slider-input" min="0" max="100" step="1" value="70" aria-label="Liquid glass transparency percentage">
+            <div class="glass-slider-scale">
+              <span>Solid</span>
+              <span>Balanced</span>
+              <span>Ultra Clear</span>
+            </div>
+          </div>
+
         </div>
 
         <!-- APP LOCK & BIOMETRICS SECURITY CARD -->
@@ -5791,6 +5803,7 @@ create policy "Users can update own logbook"
       const LEGACY_KEYS = ['attachment_logbook_data_v1', 'attachmentLogbookData'];
       const THEME_KEY = 'attachment_logbook_theme_pref';
       const ACCENT_KEY = 'attachment_logbook_accent_pref';
+      const GLASS_TRANSPARENCY_KEY = 'attachment_logbook_glass_transparency_v1';
       const ENTRY_MODE_KEY = 'attachment_logbook_entry_mode_pref';
       const LAYOUT_STYLE_KEY = 'attachment_logbook_layout_style_pref';
       const SUPABASE_CFG_KEY = 'attachment_logbook_supabase_cfg_v1';
@@ -6988,6 +7001,53 @@ create policy "Users can update own logbook"
         if (customPicker && isCustom) customPicker.value = choice;
       }
 
+
+      function getSavedGlassTransparency() {
+        try {
+          const raw = localStorage.getItem(GLASS_TRANSPARENCY_KEY);
+          if (raw !== null) {
+            const n = Number(raw);
+            if (Number.isFinite(n)) return Math.max(0, Math.min(100, Math.round(n)));
+          }
+        } catch (e) { }
+        return 70;
+      }
+
+      function applyGlassTransparency(pct) {
+        const clamped = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+        const t = clamped / 100; // 0 = solid, 1 = ultra-clear liquid glass
+        const lerp = (a, b) => Number((a + (b - a) * t).toFixed(3));
+        const mixPct = (a, b) => Math.round(a + (b - a) * t);
+        const root = document.documentElement;
+        const isDark = isResolvedDarkTheme();
+
+        const blurPx = Number((10 - 7 * t).toFixed(1));
+        const blurNavPx = Number((12 - 7.5 * t).toFixed(1));
+        root.style.setProperty('--lg-blur', `${blurPx}px`);
+        root.style.setProperty('--lg-blur-nav', `${blurNavPx}px`);
+
+        if (isDark) {
+          root.style.setProperty('--lg-card-bg', `linear-gradient(152deg, color-mix(in srgb, var(--primary) ${mixPct(22, 16)}%, rgba(255, 255, 255, ${lerp(0.14, 0.10)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(36, 12)}%, rgba(12, 16, 24, ${lerp(0.88, 0.08)})) 40%, color-mix(in srgb, var(--primary-container) ${mixPct(28, 10)}%, rgba(8, 12, 20, ${lerp(0.92, 0.14)})) 72%, color-mix(in srgb, var(--primary) ${mixPct(18, 12)}%, rgba(255, 255, 255, ${lerp(0.10, 0.06)})) 100%)`);
+          root.style.setProperty('--lg-card-bg-strong', `linear-gradient(152deg, color-mix(in srgb, var(--primary) ${mixPct(26, 18)}%, rgba(255, 255, 255, ${lerp(0.18, 0.14)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(36, 18)}%, rgba(16, 20, 30, ${lerp(0.94, 0.34)})) 46%, color-mix(in srgb, var(--primary-container) ${mixPct(28, 14)}%, rgba(12, 16, 24, ${lerp(0.96, 0.42)})) 78%, color-mix(in srgb, var(--primary) ${mixPct(20, 14)}%, rgba(255, 255, 255, ${lerp(0.14, 0.09)})) 100%)`);
+          root.style.setProperty('--lg-inner-bg', `linear-gradient(158deg, color-mix(in srgb, var(--primary) ${mixPct(18, 10)}%, rgba(255, 255, 255, ${lerp(0.10, 0.06)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(26, 8)}%, rgba(10, 14, 22, ${lerp(0.84, 0.08)})) 54%, color-mix(in srgb, var(--primary) ${mixPct(14, 8)}%, rgba(255, 255, 255, ${lerp(0.08, 0.04)})) 100%)`);
+          root.style.setProperty('--lg-chrome-bg', `linear-gradient(180deg, color-mix(in srgb, var(--primary) ${mixPct(22, 14)}%, rgba(255, 255, 255, ${lerp(0.12, 0.08)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(34, 14)}%, rgba(8, 12, 20, ${lerp(0.92, 0.18)})) 55%, color-mix(in srgb, var(--primary) ${mixPct(16, 10)}%, rgba(255, 255, 255, ${lerp(0.08, 0.05)})) 100%)`);
+          root.style.setProperty('--lg-nav-bg', `linear-gradient(165deg, color-mix(in srgb, var(--primary) ${mixPct(28, 18)}%, rgba(255, 255, 255, ${lerp(0.18, 0.12)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(36, 16)}%, rgba(10, 14, 24, ${lerp(0.92, 0.16)})) 44%, color-mix(in srgb, var(--primary-container) ${mixPct(28, 12)}%, rgba(8, 12, 20, ${lerp(0.94, 0.22)})) 74%, color-mix(in srgb, var(--primary) ${mixPct(22, 14)}%, rgba(255, 255, 255, ${lerp(0.12, 0.08)})) 100%)`);
+          root.style.setProperty('--lg-input-bg', `linear-gradient(170deg, color-mix(in srgb, var(--primary) ${mixPct(14, 10)}%, rgba(255, 255, 255, ${lerp(0.09, 0.06)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(22, 8)}%, rgba(8, 12, 20, ${lerp(0.88, 0.18)})) 100%)`);
+        } else {
+          root.style.setProperty('--lg-card-bg', `linear-gradient(152deg, color-mix(in srgb, var(--primary-container) ${mixPct(46, 22)}%, rgba(255, 255, 255, ${lerp(0.94, 0.24)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(32, 14)}%, rgba(255, 255, 255, ${lerp(0.88, 0.06)})) 38%, color-mix(in srgb, var(--primary) ${mixPct(10, 5)}%, rgba(255, 255, 255, ${lerp(0.84, 0.03)})) 68%, color-mix(in srgb, var(--primary-container) ${mixPct(48, 24)}%, rgba(255, 255, 255, ${lerp(0.92, 0.14)})) 100%)`);
+          root.style.setProperty('--lg-card-bg-strong', `linear-gradient(152deg, color-mix(in srgb, var(--primary-container) ${mixPct(38, 24)}%, rgba(255, 255, 255, ${lerp(0.97, 0.56)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(30, 18)}%, rgba(255, 255, 255, ${lerp(0.92, 0.24)})) 46%, color-mix(in srgb, var(--primary) ${mixPct(10, 7)}%, rgba(255, 255, 255, ${lerp(0.90, 0.16)})) 76%, color-mix(in srgb, var(--primary-container) ${mixPct(42, 26)}%, rgba(255, 255, 255, ${lerp(0.95, 0.34)})) 100%)`);
+          root.style.setProperty('--lg-inner-bg', `linear-gradient(158deg, color-mix(in srgb, var(--primary-container) ${mixPct(40, 18)}%, rgba(255, 255, 255, ${lerp(0.90, 0.16)})) 0%, color-mix(in srgb, var(--primary) ${mixPct(9, 4)}%, rgba(255, 255, 255, ${lerp(0.82, 0.04)})) 52%, color-mix(in srgb, var(--primary-container) ${mixPct(36, 18)}%, rgba(255, 255, 255, ${lerp(0.86, 0.10)})) 100%)`);
+          root.style.setProperty('--lg-chrome-bg', `linear-gradient(180deg, color-mix(in srgb, var(--primary-container) ${mixPct(48, 26)}%, rgba(255, 255, 255, ${lerp(0.95, 0.30)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(30, 16)}%, rgba(255, 255, 255, ${lerp(0.88, 0.10)})) 55%, color-mix(in srgb, var(--primary) ${mixPct(12, 6)}%, rgba(255, 255, 255, ${lerp(0.90, 0.14)})) 100%)`);
+          root.style.setProperty('--lg-nav-bg', `linear-gradient(165deg, color-mix(in srgb, var(--primary-container) ${mixPct(54, 30)}%, rgba(255, 255, 255, ${lerp(0.96, 0.34)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(36, 18)}%, rgba(255, 255, 255, ${lerp(0.88, 0.09)})) 44%, color-mix(in srgb, var(--primary) ${mixPct(14, 7)}%, rgba(255, 255, 255, ${lerp(0.84, 0.05)})) 72%, color-mix(in srgb, var(--primary-container) ${mixPct(50, 28)}%, rgba(255, 255, 255, ${lerp(0.92, 0.18)})) 100%)`);
+          root.style.setProperty('--lg-input-bg', `linear-gradient(170deg, color-mix(in srgb, var(--primary-container) ${mixPct(28, 14)}%, rgba(255, 255, 255, ${lerp(0.94, 0.30)})) 0%, color-mix(in srgb, var(--primary-container) ${mixPct(18, 10)}%, rgba(255, 255, 255, ${lerp(0.88, 0.14)})) 100%)`);
+        }
+
+        const sliderEl = document.getElementById('glass-transparency-slider');
+        const valEl = document.getElementById('glass-transparency-val');
+        if (sliderEl && Number(sliderEl.value) !== clamped) sliderEl.value = String(clamped);
+        if (valEl) valEl.textContent = `${clamped}%`;
+      }
+
       function applyTheme(mode) {
         const root = document.documentElement;
         if (mode === 'light') {
@@ -7002,6 +7062,7 @@ create policy "Users can update own logbook"
           btn.classList.toggle('active', btn.getAttribute('data-theme-choice') === mode);
         });
         applyAccentColor(getSavedAccentPref());
+        applyGlassTransparency(getSavedGlassTransparency());
       }
 
       function initTheme() {
@@ -7025,6 +7086,7 @@ create policy "Users can update own logbook"
           window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
             if (!document.documentElement.getAttribute('data-theme')) {
               applyAccentColor(getSavedAccentPref());
+              applyGlassTransparency(getSavedGlassTransparency());
             }
           });
         }
@@ -7047,12 +7109,25 @@ create policy "Users can update own logbook"
           });
         }
 
+        const glassSlider = document.getElementById('glass-transparency-slider');
+        if (glassSlider) {
+          glassSlider.addEventListener('input', e => {
+            const val = Number(e.target.value);
+            try { localStorage.setItem(GLASS_TRANSPARENCY_KEY, String(val)); } catch (err) { }
+            applyGlassTransparency(val);
+          });
+        }
+
         const resetAccentBtn = document.getElementById('btn-reset-accent');
         if (resetAccentBtn) {
           resetAccentBtn.addEventListener('click', () => {
-            try { localStorage.setItem(ACCENT_KEY, 'blue'); } catch (err) { }
+            try {
+              localStorage.setItem(ACCENT_KEY, 'blue');
+              localStorage.setItem(GLASS_TRANSPARENCY_KEY, '70');
+            } catch (err) { }
             applyAccentColor('blue');
-            showSnackbar('Theme color reset to Blue');
+            applyGlassTransparency(70);
+            showSnackbar('Appearance reset to default');
           });
         }
       }
