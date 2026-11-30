@@ -4707,6 +4707,154 @@
       }
     }
 
+
+    /* --- CUSTOM UPLOADED TOPOGRAPHIC WALLPAPERS --- */
+    :root[data-bg-style="topo-obsidian"] body::before,
+    :root[data-bg-style="topo-cyan"] body::before,
+    :root[data-bg-style="topo-coral"] body::before,
+    :root[data-bg-style="topo-lime"] body::before,
+    :root[data-bg-style="topo-light"] body::before {
+      background: none !important;
+    }
+
+    :root[data-bg-style="topo-obsidian"] body::after,
+    :root[data-bg-style="topo-cyan"] body::after,
+    :root[data-bg-style="topo-coral"] body::after,
+    :root[data-bg-style="topo-lime"] body::after,
+    :root[data-bg-style="topo-light"] body::after {
+      opacity: 1;
+      -webkit-mask-image: none;
+      mask-image: none;
+      filter: none;
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+
+    :root[data-bg-style="topo-obsidian"] body::after {
+      background-color: #050505;
+      background-image: url("./backgrounds/topo-obsidian.jpg");
+    }
+
+    :root[data-bg-style="topo-cyan"] body::after {
+      background-color: #030709;
+      background-image: url("./backgrounds/topo-cyan.jpg");
+    }
+
+    :root[data-bg-style="topo-coral"] body::after {
+      background-color: #070405;
+      background-image: url("./backgrounds/topo-coral.jpg");
+    }
+
+    :root[data-bg-style="topo-lime"] body::after {
+      background-color: #040704;
+      background-image: url("./backgrounds/topo-lime.jpg");
+    }
+
+    :root[data-bg-style="topo-light"] body::after {
+      background-color: #f8fafc;
+      background-image: url("./backgrounds/topo-light.jpg");
+    }
+
+    /* Automatic frosted contrast guard when pairing dark wallpapers with Light mode */
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .m3-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .stat-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .date-nav-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .week-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .export-toolbar,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .m3-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .stat-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .date-nav-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .week-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .export-toolbar,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .m3-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .stat-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .date-nav-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .week-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .export-toolbar,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .m3-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .stat-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .date-nav-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .week-card,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .export-toolbar {
+      background: linear-gradient(
+        152deg,
+        color-mix(in srgb, var(--primary-container) 34%, rgba(255, 255, 255, 0.80)) 0%,
+        color-mix(in srgb, var(--primary-container) 22%, rgba(255, 255, 255, 0.68)) 55%,
+        color-mix(in srgb, var(--primary-container) 36%, rgba(255, 255, 255, 0.76)) 100%
+      );
+    }
+
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .top-chrome,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .top-chrome,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .top-chrome,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .top-chrome,
+    :root:not([data-theme="dark"])[data-bg-style="topo-obsidian"] .m3-bottom-nav,
+    :root:not([data-theme="dark"])[data-bg-style="topo-cyan"] .m3-bottom-nav,
+    :root:not([data-theme="dark"])[data-bg-style="topo-coral"] .m3-bottom-nav,
+    :root:not([data-theme="dark"])[data-bg-style="topo-lime"] .m3-bottom-nav {
+      background: color-mix(in srgb, var(--primary-container) 30%, rgba(255, 255, 255, 0.82));
+    }
+
+    /* Automatic smoked-glass contrast guard when pairing white Light Topo with Dark mode */
+    :root[data-theme="dark"][data-bg-style="topo-light"] .m3-card,
+    :root[data-theme="dark"][data-bg-style="topo-light"] .stat-card,
+    :root[data-theme="dark"][data-bg-style="topo-light"] .date-nav-card,
+    :root[data-theme="dark"][data-bg-style="topo-light"] .week-card,
+    :root[data-theme="dark"][data-bg-style="topo-light"] .export-toolbar {
+      background: linear-gradient(
+        152deg,
+        color-mix(in srgb, var(--primary-container) 28%, rgba(14, 18, 28, 0.82)) 0%,
+        color-mix(in srgb, var(--primary-container) 18%, rgba(10, 14, 22, 0.74)) 55%,
+        color-mix(in srgb, var(--primary-container) 26%, rgba(14, 18, 28, 0.80)) 100%
+      );
+    }
+
+    :root[data-theme="dark"][data-bg-style="topo-light"] .top-chrome,
+    :root[data-theme="dark"][data-bg-style="topo-light"] .m3-bottom-nav {
+      background: color-mix(in srgb, var(--primary-container) 24%, rgba(12, 16, 24, 0.84));
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .m3-card,
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .stat-card,
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .date-nav-card,
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .week-card,
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .export-toolbar {
+        background: linear-gradient(
+          152deg,
+          color-mix(in srgb, var(--primary-container) 28%, rgba(14, 18, 28, 0.82)) 0%,
+          color-mix(in srgb, var(--primary-container) 18%, rgba(10, 14, 22, 0.74)) 55%,
+          color-mix(in srgb, var(--primary-container) 26%, rgba(14, 18, 28, 0.80)) 100%
+        );
+      }
+
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .top-chrome,
+      :root:not([data-theme="light"])[data-bg-style="topo-light"] .m3-bottom-nav {
+        background: color-mix(in srgb, var(--primary-container) 24%, rgba(12, 16, 24, 0.84));
+      }
+    }
+
+    .bg-thumb-topo-obsidian::after {
+      background: #050505 url("./backgrounds/topo-obsidian.jpg") center / cover no-repeat;
+    }
+
+    .bg-thumb-topo-cyan::after {
+      background: #030709 url("./backgrounds/topo-cyan.jpg") center / cover no-repeat;
+    }
+
+    .bg-thumb-topo-coral::after {
+      background: #070405 url("./backgrounds/topo-coral.jpg") center / cover no-repeat;
+    }
+
+    .bg-thumb-topo-lime::after {
+      background: #040704 url("./backgrounds/topo-lime.jpg") center / cover no-repeat;
+    }
+
+    .bg-thumb-topo-light::after {
+      background: #f8fafc url("./backgrounds/topo-light.jpg") center / cover no-repeat;
+    }
+
     /* --- Background Style Selector Grid in Settings --- */
     .bg-style-box {
       margin-top: 16px;
@@ -5587,17 +5735,29 @@
                 <span class="bg-thumb bg-thumb-aurora" aria-hidden="true"></span>
                 <span>Aurora Waves</span>
               </button>
-              <button type="button" class="bg-style-btn" data-bg-choice="topo">
-                <span class="bg-thumb bg-thumb-topo" aria-hidden="true"></span>
-                <span>Topographic</span>
+              <button type="button" class="bg-style-btn" data-bg-choice="topo-obsidian">
+                <span class="bg-thumb bg-thumb-topo-obsidian" aria-hidden="true"></span>
+                <span>Obsidian Topo</span>
+              </button>
+              <button type="button" class="bg-style-btn" data-bg-choice="topo-cyan">
+                <span class="bg-thumb bg-thumb-topo-cyan" aria-hidden="true"></span>
+                <span>Cyan Topo</span>
+              </button>
+              <button type="button" class="bg-style-btn" data-bg-choice="topo-coral">
+                <span class="bg-thumb bg-thumb-topo-coral" aria-hidden="true"></span>
+                <span>Coral Topo</span>
+              </button>
+              <button type="button" class="bg-style-btn" data-bg-choice="topo-lime">
+                <span class="bg-thumb bg-thumb-topo-lime" aria-hidden="true"></span>
+                <span>Lime Topo</span>
+              </button>
+              <button type="button" class="bg-style-btn" data-bg-choice="topo-light">
+                <span class="bg-thumb bg-thumb-topo-light" aria-hidden="true"></span>
+                <span>Light Topo</span>
               </button>
               <button type="button" class="bg-style-btn" data-bg-choice="orbs">
                 <span class="bg-thumb bg-thumb-orbs" aria-hidden="true"></span>
                 <span>3D Soft Orbs</span>
-              </button>
-              <button type="button" class="bg-style-btn" data-bg-choice="grid">
-                <span class="bg-thumb bg-thumb-grid" aria-hidden="true"></span>
-                <span>Dot Grid</span>
               </button>
               <button type="button" class="bg-style-btn" data-bg-choice="silk">
                 <span class="bg-thumb bg-thumb-silk" aria-hidden="true"></span>
@@ -7337,6 +7497,11 @@ create policy "Users can update own logbook"
 
       const BG_STYLE_LABELS = {
         aurora: 'Aurora Waves',
+        'topo-obsidian': 'Obsidian Topo',
+        'topo-cyan': 'Cyan Topo',
+        'topo-coral': 'Coral Topo',
+        'topo-lime': 'Lime Topo',
+        'topo-light': 'Light Topo',
         topo: 'Topographic',
         orbs: '3D Soft Orbs',
         grid: 'Dot Grid',
